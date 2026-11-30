@@ -1,0 +1,1 @@
+# Buyuk-capli-ai-deneme
