@@ -1,0 +1,6 @@
+The user wants a limerick about GPU computing.
+A limerick has an AABBA rhyme scheme and a specific rhythm (anapestic).A CPU works in a line, rather slow,
+One task at a time in a row.
+But a GPU’s might
+Runs thousands in flight,
+Parallel power makes data flow.
