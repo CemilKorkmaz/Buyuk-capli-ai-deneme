@@ -12,6 +12,8 @@ from openai import OpenAI
 MODEL = "nvidia/nemotron-3-ultra-550b-a55b"
 BASE_URL = "https://integrate.api.nvidia.com/v1"
 
+DEFAULT_PROMPT = "Write a limerick about the wonders of GPU computing."
+
 
 def main() -> None:
     api_key = os.environ.get("NVIDIA_API_KEY")
@@ -20,11 +22,14 @@ def main() -> None:
         print('Calistirmadan once: export NVIDIA_API_KEY="nvapi-..."', file=sys.stderr)
         sys.exit(1)
 
+    prompt = os.environ.get("NEMOTRON_PROMPT") or DEFAULT_PROMPT
+    print(f">>> PROMPT: {prompt}\n\n", flush=True)
+
     client = OpenAI(base_url=BASE_URL, api_key=api_key)
 
     completion = client.chat.completions.create(
         model=MODEL,
-        messages=[{"role": "user", "content": "Write a limerick about the wonders of GPU computing."}],
+        messages=[{"role": "user", "content": prompt}],
         temperature=0.8,
         top_p=0.95,
         max_tokens=16384,

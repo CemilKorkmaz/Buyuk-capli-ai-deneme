@@ -2,6 +2,11 @@ name: Nemotron Test
 
 on:
   workflow_dispatch:
+    inputs:
+      prompt:
+        description: "Modele sorulacak soru (bos birakilirsa varsayilan prompt)"
+        required: false
+        default: ""
   push:
     branches: [ "arena/17504261-buyuk-capli-ai-deneme" ]
 
@@ -25,6 +30,7 @@ jobs:
       - name: Run Nemotron test
         env:
           NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+          NEMOTRON_PROMPT: ${{ inputs.prompt }}
         run: python nemotron_test.py 2>&1 | tee nemotron_output.txt
 
       - name: Publish output
