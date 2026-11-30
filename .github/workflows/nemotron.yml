@@ -1,0 +1,25 @@
+name: Nemotron Test
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ "arena/17504261-buyuk-capli-ai-deneme" ]
+
+jobs:
+  nemotron:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install deps
+        run: pip install openai
+
+      - name: Run Nemotron test
+        env:
+          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+        run: python nemotron_test.py
