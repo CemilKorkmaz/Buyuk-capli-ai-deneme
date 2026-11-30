@@ -1,11 +1,14 @@
+>>> PROMPT: Write a limerick about the wonders of GPU computing.
+
+
 The user wants a limerick about GPU computing.
 A limerick has an AABBA rhyme scheme and a specific rhythm (anapestic).
-Topic: GPU computing (parallel processing, speed, graphics, AI, many cores).
+Topic: Wonders of GPU computing (parallel processing, speed, graphics, AI).
 
 ----- CEVAP -----
 
-A CPU runs in a line, slow and steady,
-But a GPU makes the compute **ready**.
-With thousands of cores,
-It kicks open doors,
-Processing data **heavy and heady**.
+A CPU runs one by one,  
+But the GPU gets the job done.  
+With thousands of cores,  
+It opens the doors,  
+To parallel power and fun.
