@@ -1,14 +1,24 @@
->>> PROMPT: Write a limerick about the wonders of GPU computing.
+>>> PROMPT: Dikey (9:16) telefon formatinda video uretebiliyor musun? Senden dogrudan bir mp4 video dosyasi alabilir miyim? Hangi cikti turlerini uretebiliyorsun: metin, gorsel, ses, video? Video uretemiyorsan bunun icin hangi arac veya modelleri onerirsin? Kisa ve net cevap ver.
 
 
-The user wants a limerick about GPU computing.
-A limerick has an AABBA rhyme scheme and a specific rhythm (anapestic).
-Topic: Wonders of GPU computing (parallel processing, speed, graphics, AI).
+The user is asking for my capabilities regarding video generation, specifically in 9:16 format, and what output types I can produce (text, image, audio, video). They also want recommendations if I can't do video. The answer must be short and clear.
 
 ----- CEVAP -----
 
-A CPU runs one by one,  
-But the GPU gets the job done.  
-With thousands of cores,  
-It opens the doors,  
-To parallel power and fun.
+**Hayır, video üretemiyorum.** Sana doğrudan bir **MP4 dosyası veremem.**
+
+**Üretebildiğim Çıktı Türleri:**
+*   **Metin:** Evet (kod, makale, senaryo, prompt vb.).
+*   **Görsel:** **Hayır** (görsel üretemem, sadece görsel için *prompt* yazabilirim).
+*   **Ses:** **Hayır**.
+*   **Video:** **Hayır**.
+
+**Video Üretimi İçin Önerilen Araçlar (9:16 Dikey Format Desteği Olanlar):**
+1.  **Runway Gen-3 Alpha / Gen-2** (En kaliteli, aspect ratio seçimi var).
+2.  **Luma Dream Machine** (Hızlı, aspect ratio desteği var).
+3.  **Kling AI** (KLING) (Çok gerçekçi, 9:16 destekler).
+4.  **Pika Labs (Pika 1.5/Art)** (Aspect ratio komutları ile `-ar 9:16` yapabilirsin).
+5.  **Sora (OpenAI)** (Erişim varsa en iyisi).
+6.  **Hailuo AI (Minimax)** (Şu an ücretsiz/sınırsız deneme, 9:16 çok başarılı).
+
+**İpucu:** Benim yazdığım **detaylı video prompt'larını** bu araçlara kopyalayıp yapıştırarak (ve `--ar 9:16` veya ayarlardan dikey formatı seçerek) istediğin videoyu üretebilirsin.
