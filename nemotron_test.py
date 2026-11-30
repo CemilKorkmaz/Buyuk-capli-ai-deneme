@@ -32,14 +32,21 @@ def main() -> None:
         stream=True,
     )
 
+    saw_reasoning = False
+    answer_started = False
     for chunk in completion:
         if not chunk.choices:
             continue
-        reasoning = getattr(chunk.choices[0].delta, "reasoning_content", None)
+        delta = chunk.choices[0].delta
+        reasoning = getattr(delta, "reasoning_content", None)
         if reasoning:
+            saw_reasoning = True
             print(reasoning, end="")
-        if chunk.choices[0].delta.content is not None:
-            print(chunk.choices[0].delta.content, end="")
+        if delta.content is not None:
+            if saw_reasoning and not answer_started:
+                print("\n\n----- CEVAP -----\n")
+            answer_started = True
+            print(delta.content, end="")
     print()
 
 
