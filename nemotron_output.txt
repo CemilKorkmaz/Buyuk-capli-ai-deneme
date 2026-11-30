@@ -1,6 +1,11 @@
 The user wants a limerick about GPU computing.
-A limerick has an AABBA rhyme scheme and a specific rhythm (anapestic).A CPU works in a line, rather slow,
-One task at a time in a row.
-But a GPU’s might
-Runs thousands in flight,
-Parallel power makes data flow.
+A limerick has an AABBA rhyme scheme and a specific rhythm (anapestic).
+Topic: GPU computing (parallel processing, speed, graphics, AI, many cores).
+
+----- CEVAP -----
+
+A CPU runs in a line, slow and steady,
+But a GPU makes the compute **ready**.
+With thousands of cores,
+It kicks open doors,
+Processing data **heavy and heady**.
